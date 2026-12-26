@@ -1,5 +1,9 @@
 # Calibration Atlas
 
+**[Open the interactive workbench](https://loaff123.github.io/calibration-atlas/)** · [在线体验](https://loaff123.github.io/calibration-atlas/)
+
+Deployment check on 26 December 2026, after the offline report. All six served files matched the tested build. The live two-branch example merged at 9.0, and the NIST case gave 1705105.6 in the Chinese mobile view.
+
 An offline inverse calibration workbench for people who measure a response and need to infer the input. A single crossing can hide a second solution. A coarse plot can hide the entire answer. Atlas returns a union of closed ranges restricted to the observed reference span, along with the fitted crossings, lack-of-fit warning and the integer polynomial behind the decision.
 
 ## Try it
