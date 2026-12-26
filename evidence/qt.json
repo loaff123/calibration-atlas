@@ -1,0 +1,80 @@
+{
+  "checks": [
+    {
+      "checks": [
+        "viewport",
+        "initial split",
+        "labels",
+        "accessible plot",
+        "focus",
+        "merge",
+        "scrub",
+        "NIST",
+        "misspecification",
+        "level",
+        "locale",
+        "reject invalid row",
+        "recover",
+        "custom",
+        "invalid reading",
+        "recalculate",
+        "download name"
+      ],
+      "width": 1320,
+      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) QtWebEngine/5.15.2 Chrome/83.0.4103.122 Safari/537.36"
+    },
+    {
+      "blob": true,
+      "lang": "zh-CN"
+    },
+    {
+      "lang": "zh-CN",
+      "width": 390,
+      "overflow": false,
+      "summary": "95% \u7f6e\u4fe1\u96c6 \u00b7 2 \u4e2a\u533a\u95f4"
+    },
+    {
+      "checks": [
+        "viewport",
+        "initial split",
+        "labels",
+        "accessible plot",
+        "focus",
+        "merge",
+        "scrub",
+        "NIST",
+        "misspecification",
+        "level",
+        "locale",
+        "reject invalid row",
+        "recover",
+        "custom",
+        "invalid reading",
+        "recalculate",
+        "download name"
+      ],
+      "width": 390,
+      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) QtWebEngine/5.15.2 Chrome/83.0.4103.122 Safari/537.36"
+    },
+    {
+      "blob": true,
+      "lang": "zh-CN"
+    },
+    {
+      "afterKey": "6.2049"
+    },
+    {
+      "offline": "file:",
+      "initial": 2
+    }
+  ],
+  "requests": [
+    "/calibration-atlas/",
+    "/calibration-atlas/atlas.css",
+    "/calibration-atlas/examples.js",
+    "/calibration-atlas/kernel.js",
+    "/calibration-atlas/ui.js"
+  ],
+  "download": 1860,
+  "verified": "NIST bounds and certificate after save"
+}

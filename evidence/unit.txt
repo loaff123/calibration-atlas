@@ -1,0 +1,20 @@
+✔ NIST certified coefficients, sigma, independent handbook inverse (5.979996ms)
+✔ misspecified linear fit gets flagged (1.597094ms)
+✔ weak and flat with no unique estimate (1.542392ms)
+✔ split and reflection (1.405197ms)
+✔ sub-grid interval invisible to 1001 uniformly spaced nodes (1.562379ms)
+✔ critical values at extreme sizes (0.301752ms)
+✔ polynomial roots at both edges and repeated interior contact (0.711135ms)
+✔ level and replication (4.767678ms)
+✔ negative, malformed, insufficient and degenerate cases (2.128584ms)
+✔ row order invariance (2.424865ms)
+✔ ambiguous numeric display and ill-conditioned leverage rejected (0.84869ms)
+✔ exact quartic with non-dyadic repeated root and isolated component (0.755266ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 125.575734
